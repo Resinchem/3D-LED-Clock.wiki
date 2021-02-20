@@ -29,6 +29,22 @@ The Credentails.h file contains information regarding the wifi SSID, wifi passwo
 ### Setttings.h
 The top section of the Settings file contains settings that are normally set during the initial installation process.  This includes items such as the milliamps of your power supply, wifi and MQTT settings, etc. and do not need to be changed unless something in your environment (like MQTT broker) changes.
 
+#### WiFi Modes
+In addition to joining your local wifi, the clock can broadcast a local 'hot spot' for connecting to the web app in situations where the normal wifi is not available.  This might be useful if using the clock in the backyard for timer or scoreboard functions, or at a friend's house for game night (or if you simply do not want the clock on your wifi network). When local AP mode is enabled, you can connect to the broadcast hotspot via phone, table or laptop and connect to the web server for controlling most functions of the clock.  WiFi modes are set in the Settings.h file as follows:
+
+- 0: Only broadcast a local hot spot (soft access point) and do not attempt to connect to normal wifi
+- 1: Only connect to normal wifi and do not broadcast a hot-spot
+- 2: Both
+
+If using the local hot spot, you will need to connect your device to the broadcasting 'CLOCK-AP' access point with a default password of '1234567890'. You can change both the access point name and password if desired by editing the value for APssid and APpassword in the clock_main.ino file.
+
+When connected to the hot-spot, the web interface can be reached via browser at IP address: 192.168.4.1.
+
+*Additional Notes*:
+- If the clock is normally connected to your wifi and you do not envision needing the hot-spot, it is recommended for security reasons to set WIFIMODE to 1.
+- MQTT is only available when the clock is connected to normal wifi and the MQTT broker is visible on the same network as the clock.
+
+#### Other Options
 The more interesting part of this file are listed under the "Options" portion.  This allows you to change or update a number of default boot options, such as 12/24 hour display for the clock, Fahrenheit or Celsius for temperature, default colors for the various modes, etc.  Note that these are just the 'boot' defaults.  Any of these values can be changed via the web app or MQTT after boot up completes.  Open the Settings.h file in the Arduino IDE or other text editor to review and change. Each of the options are documented within the Settings.h file itself with the valid values or ranges, but are summarized here:
 
 - `clockMode`: Set the default display mode after boot (Clock, Countdown, Temperature, Scoreboard)
