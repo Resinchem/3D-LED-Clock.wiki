@@ -12,6 +12,7 @@ The 3D LED Clock is a ESP8266-based clock, countdown timer, temperature display 
 
 ### Built-in Web Server
 A built-in web server allows you to set and control many functions of the clock via any web browser (computer, phone, tablet, etc.)
+
 ![ClockWebApp_Small](https://user-images.githubusercontent.com/55962781/108584944-3ffc3c00-7313-11eb-80b4-de5bf9b65107.jpg)
 
 ### Local button control
