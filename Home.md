@@ -2,7 +2,7 @@
 
 ![ClockMontage_HA_Small](https://user-images.githubusercontent.com/55962781/108584652-2c4fd600-7311-11eb-9c56-c8724e5a356a.jpg)
 
-The 3D LED Clock is a ESP8266-based clock, countdown timer, temperature display and scoreboard device.  The entire body and enclosure components are printed with a basic 3D printer (an Ender3 Pro in my case) and consists of standard, low-cost easy to obtain parts.  It can be built by anyone that has basic soldering skills and access to a 3D printer.
+The 3D LED Clock is a ESP8266-based clock, countdown timer, temperature display and scoreboard device.  The entire body and enclosure components are printed with a basic 3D printer (an Ender3 Pro in my case) and consists of standard, low-cost easy to obtain parts.  It can be built by anyone that has basic soldering skills and access to a 3D printer. *Note that the information in this wiki is based on the use of a Wemos D1 Mini board and built as describe at* [ResinChem Tech Blog](https://resinchemtech.blogspot.com/2021/02/3d-printed-clock-scoreboard-and-more.html). If you used a different board (say a NodeMCU) or otherwise altered the design, you will need to adapt the information in this wiki to match your build/environment.
 
 ## Key Features
 * Four different functions: 12 or 24 hour clock, countdown timer with buzzer, room temperature (C or F) and scoreboard
