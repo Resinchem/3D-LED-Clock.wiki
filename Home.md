@@ -16,7 +16,7 @@ A built-in web server allows you to set and control many functions of the clock 
 ![ClockWebApp_Small](https://user-images.githubusercontent.com/55962781/108584944-3ffc3c00-7313-11eb-80b4-de5bf9b65107.jpg)
 
 ### Local button control
-Want to use the clock in the backyard or driveway for badminton or an little two-on-two driveway basketball where wifi might not be available?  No problem!  The clock also has local button control.
+Want to use the clock in the backyard for a badminton tournament, in the driveway for a little two-on-two basketball action, or for game night somewhere  that wifi might not be available?  No problem!  The clock also has local button control.
 
 ![ClockButtonControl_small](https://user-images.githubusercontent.com/55962781/108585001-a6815a00-7313-11eb-991f-80e0f757ae75.jpg)
 
