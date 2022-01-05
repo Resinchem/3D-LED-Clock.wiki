@@ -23,7 +23,7 @@ If you wish to change the root topics, you currently must edit all of the topics
 ## Home Assistant Integration
 ![clock_ha_scoreboard_small](https://user-images.githubusercontent.com/55962781/108585123-96b64580-7314-11eb-96bc-57ae32154796.jpg)
 
-Currently, the clock does not support MQTT Discovery within Home Assistant. This means that the state sensors have to be manually setup via YAML in your configuration files.  There are sample YAML files in the repository's [\homeassistant]9https://github.com/Resinchem/3D-LED-Clock/tree/main/homeassistant) folder, along with additional information on how you might use these as samples or guidelines in your own Home Assistant instance.
+Currently, the clock does not support MQTT Discovery within Home Assistant. This means that the state sensors have to be manually setup via YAML in your configuration files.  There are sample YAML files in the repository's [\homeassistant](https://github.com/Resinchem/3D-LED-Clock/tree/main/homeassistant) folder, along with additional information on how you might use these as samples or guidelines in your own Home Assistant instance.
 
 I would love to eventually make the clock available via MQTT discovery, so that there isn't a need to manually create all the YAML code for the various state sensors.  I would welcome any assistance anyone may offer if they have some experience in this area.
 
